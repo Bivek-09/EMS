@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="432" height="932" viewBox="0 0 432 932">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF8FA"/>
+      <stop offset="0.52" stop-color="#FFFDFD"/>
+      <stop offset="1" stop-color="#FCE8EE"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F9D5E0"/>
+      <stop offset="1" stop-color="#FCEAF0"/>
+    </linearGradient>
+    <linearGradient id="maroon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A3163D"/>
+      <stop offset="1" stop-color="#741123"/>
+    </linearGradient>
+  </defs>
+  <rect width="432" height="932" fill="url(#base)"/>
+  <!-- Upper-left restrained wave -->
+  <path d="M0 0H164C143 34 112 62 70 82C42 95 18 109 0 132Z" fill="url(#maroon)"/>
+  <path d="M0 132C31 91 77 78 112 57C147 36 169 17 184 0H220C195 41 155 70 111 91C63 114 27 137 0 178Z" fill="url(#pink)"/>
+  <path d="M0 177C37 127 83 111 132 87C177 65 213 35 236 0" fill="none" stroke="#F5C5D4" stroke-width="2" opacity=".75"/>
+  <!-- Very subtle center glow -->
+  <ellipse cx="216" cy="465" rx="260" ry="330" fill="#FFFFFF" opacity=".28"/>
+  <!-- Lower-right restrained wave -->
+  <path d="M432 932H268C302 899 342 882 383 860C403 849 419 836 432 820Z" fill="url(#maroon)"/>
+  <path d="M432 820C399 857 361 876 318 897C287 912 259 923 238 932H198C235 899 278 880 322 858C370 834 405 806 432 772Z" fill="url(#pink)"/>
+  <path d="M432 772C393 819 345 844 297 868C258 887 224 910 198 932" fill="none" stroke="#F5C5D4" stroke-width="2" opacity=".8"/>
+</svg>
